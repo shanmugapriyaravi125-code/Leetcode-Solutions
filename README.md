@@ -83,6 +83,7 @@
 | [2284-sender-with-largest-word-count](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2284-sender-with-largest-word-count) |
 | [2390-removing-stars-from-a-string](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2390-removing-stars-from-a-string) |
 | [2785-sort-vowels-in-a-string](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2785-sort-vowels-in-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3746-minimum-string-length-after-balanced-removals) |
 | [3794-reverse-string-prefix](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3884-first-matching-character-from-both-ends) |
@@ -97,6 +98,7 @@
 | [2000-reverse-prefix-of-word](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2000-reverse-prefix-of-word) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 | [2390-removing-stars-from-a-string](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2390-removing-stars-from-a-string) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 | [3746-minimum-string-length-after-balanced-removals](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3746-minimum-string-length-after-balanced-removals) |
 ## Simulation
 |  |
@@ -107,6 +109,7 @@
 | [2460-apply-operations-to-an-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2460-apply-operations-to-an-array) |
 | [3069-distribute-elements-into-two-arrays-i](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3069-distribute-elements-into-two-arrays-i) |
 | [3179-find-the-n-th-value-after-k-seconds](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3179-find-the-n-th-value-after-k-seconds) |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3561-resulting-string-after-adjacent-removals) |
 ## Counting
 |  |
 | ------- |
