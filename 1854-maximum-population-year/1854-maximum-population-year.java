@@ -10,8 +10,7 @@ class Solution {
             ans[right+1]--;
          }
      }
-     for(int i=0;i<2051;i++)
-  System.out.println(i+" "+ans[i]);
+ 
      int max=0,a=0;
      for(int i=1;i<2051;i++)
      {
