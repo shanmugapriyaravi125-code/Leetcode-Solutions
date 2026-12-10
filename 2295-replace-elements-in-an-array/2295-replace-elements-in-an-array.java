@@ -7,9 +7,8 @@ class Solution {
         
         for(int[] k:operations)
         {
-            int index=map.get(k[0]);
+            int index=map.remove(k[0]);
            nums[index]=k[1];
-           map.remove(k[0]);
            map.put(k[1],index);
            
         }
