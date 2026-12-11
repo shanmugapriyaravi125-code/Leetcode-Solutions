@@ -10,7 +10,7 @@ class Solution {
             if(j-i+1 == k)
             {
                 int avg=sum/k;
-                System.out.println(avg);   
+               
                 if(avg >= threshold)
                  count++;
                 sum-=arr[i];
