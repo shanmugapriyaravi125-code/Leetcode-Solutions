@@ -14,7 +14,7 @@ class Solution {
               if(j-i+1 ==k)
               {
                ans[p++]=nums[l.get(0)];
-               if(nums[l.getFirst()]==nums[i])
+               if(l.getFirst()==i)
                 l.removeFirst();
                i++;
               }
