@@ -1,37 +1,22 @@
 class Solution {
     public int lengthOfLongestSubstring(String s) {
-       Stack<Character> stk = new Stack<>();
-       Map<Character,Integer> map = new HashMap<>();
        char c[]=s.toCharArray();
-       int n=s.length();
+       Map<Character,Integer> map = new HashMap<>();
+       int n=c.length;
+       if(n==1)return 1;
        int max=0;
-       int j=0;
-       for(int i=0;i<n;i++)
-       {
-         if(map.containsKey(c[i]))
-         {
-            max=Math.max(max,stk.size());
-            
-            while(!stk.isEmpty())
-            {
-                stk.pop();
-                
-            }
-            map.clear();
-            i= ++j;
-            stk.push(c[i]);
-            map.put(c[i],1);
-            continue;
-         } 
-        else
-        {
-                stk.push(c[i]);
-                map.put(c[i],1);
-        }
-       }
-       max=Math.max(max,stk.size());
-    
-    return  max;
+      for(int i=0,j=0;j<n;j++)
+      {
+          map.merge(c[j],1,Integer::sum);
+          while(map.get(c[j])!=1)
+          {
+            map.put(c[i],map.getOrDefault(c[i],0)-1);
+            i++;
+          }
+        max=Math.max(max,j-i+1);
+      }
+    return max;
+
 
     }
 }
