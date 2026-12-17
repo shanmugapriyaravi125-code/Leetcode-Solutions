@@ -24,6 +24,7 @@
 | [0724-find-pivot-index](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0724-find-pivot-index) |
 | [0739-daily-temperatures](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0739-daily-temperatures) |
 | [0867-transpose-matrix](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0867-transpose-matrix) |
+| [0904-fruit-into-baskets](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [1094-car-pooling](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1094-car-pooling) |
 | [1109-corporate-flight-bookings](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1109-corporate-flight-bookings) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
@@ -68,6 +69,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0567-permutation-in-string](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0692-top-k-frequent-words) |
+| [0904-fruit-into-baskets](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
@@ -274,6 +276,7 @@
 | [0239-sliding-window-maximum](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0239-sliding-window-maximum) |
 | [0567-permutation-in-string](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0643-maximum-average-subarray-i](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0643-maximum-average-subarray-i) |
+| [0904-fruit-into-baskets](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0904-fruit-into-baskets) |
 | [1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1343-number-of-sub-arrays-of-size-k-and-average-greater-than-or-equal-to-threshold) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 ## Divide and Conquer
