@@ -4,10 +4,11 @@ class Solution {
      //Arrays.fill(arr,false);
      for(int k:bulbs)
         arr[k]=!arr[k];
-    bulbs.clear();
+   // bulbs.clear();
+   List<Integer> l = new ArrayList<>();
     for(int i=1;i<=100;i++)
      if(arr[i])
-       bulbs.add(i);
-return bulbs;
+       l.add(i);
+return l;
     }
 }
