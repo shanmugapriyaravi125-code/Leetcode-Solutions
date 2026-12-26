@@ -1,7 +1,7 @@
 class Solution {
     public List<Integer> toggleLightBulbs(List<Integer> bulbs) {
      boolean arr[]=new boolean[101];
-     Arrays.fill(arr,false);
+     //Arrays.fill(arr,false);
      for(int k:bulbs)
         arr[k]=!arr[k];
     bulbs.clear();
