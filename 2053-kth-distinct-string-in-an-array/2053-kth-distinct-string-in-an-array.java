@@ -8,8 +8,13 @@ class Solution {
          int c=0;
         for(String s:arr)
         {
-            if(map.get(s)==1)c++;
-            if(map.get(s)==1&& c==k)return s;
+            if(map.get(s)==1)
+            {
+                if(k==1)return s;
+                else
+                 k--;
+            }
+            
              
         } 
     return "";
