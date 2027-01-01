@@ -14,6 +14,6 @@ public class Solution extends VersionControl {
             } else
                 i = mid + 1;
         }
-        return bad;
+        return i;
     }
 }
