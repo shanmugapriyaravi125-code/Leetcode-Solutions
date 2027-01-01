@@ -36,6 +36,7 @@
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1854-maximum-population-year](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1854-maximum-population-year) |
 | [1991-find-the-middle-index-in-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1991-find-the-middle-index-in-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2091-removing-minimum-and-maximum-from-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2091-removing-minimum-and-maximum-from-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
@@ -73,6 +74,7 @@
 | [0567-permutation-in-string](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0567-permutation-in-string) |
 | [0692-top-k-frequent-words](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [0904-fruit-into-baskets](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0904-fruit-into-baskets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2260-minimum-consecutive-cards-to-pick-up](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2260-minimum-consecutive-cards-to-pick-up) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
@@ -99,6 +101,7 @@
 | [1528-shuffle-string](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1528-shuffle-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1844-replace-all-digits-with-characters) |
 | [2000-reverse-prefix-of-word](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2000-reverse-prefix-of-word) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2273-find-resultant-array-after-removing-anagrams](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2273-find-resultant-array-after-removing-anagrams) |
 | [2284-sender-with-largest-word-count](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2284-sender-with-largest-word-count) |
 | [2390-removing-stars-from-a-string](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2390-removing-stars-from-a-string) |
@@ -142,6 +145,7 @@
 | [0451-sort-characters-by-frequency](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0451-sort-characters-by-frequency) |
 | [0692-top-k-frequent-words](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/0692-top-k-frequent-words) |
 | [1854-maximum-population-year](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/1854-maximum-population-year) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2150-find-all-lonely-numbers-in-the-array](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2150-find-all-lonely-numbers-in-the-array) |
 | [2284-sender-with-largest-word-count](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/2284-sender-with-largest-word-count) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/shanmugaravi577-commits/Leetcode-Solutions/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
