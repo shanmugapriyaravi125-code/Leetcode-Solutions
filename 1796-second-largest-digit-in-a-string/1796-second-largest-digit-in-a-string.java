@@ -5,7 +5,7 @@ class Solution {
      for(char c:s.toCharArray())
      {
         int ch= c-'0';
-        System.out.println(ch);
+       // System.out.println(ch);
         if(ch>=0 && ch<=9)
         {
             if(ch>fmax)
