@@ -1,15 +1,25 @@
 class Solution {
     public int secondHighest(String s) {
-      int n=s.length();
-      List<Character>l =new ArrayList<>() ;
-      for(char c:s.toCharArray())
+     int n= s.length();
+     int fmax=0;
+     for(char c:s.toCharArray())
      {
-        if(Character.isDigit(c) && !l.contains(c)){l.add(c);}     
+        if(c-'0'>=0 && c-'0'<=9)
+        {
+            if(c-'0'>fmax)
+             fmax=c-'0';
+        }
      }
-     l.sort(Comparator.reverseOrder());
-    // System.out.println(l);
-     n= l.size();
-    if(n>=2)return l.get(1)-'0';
-    return -1;
+     int smax=-1;
+     for(char c:s.toCharArray())
+     {
+          if(c-'0'>=0 && c-'0'<=9)
+        {
+            if(c-'0'<fmax && c-'0'>smax)
+             smax=c-'0';
+        }
+     }
+  return smax;
+
     }
 }
